@@ -104,7 +104,26 @@ uv run scripts/update_collection_index.py --offline
 <!-- BILIBILI_COLLECTION_INDEX_START -->
 <!-- 下面内容由 scripts/update_collection_index.py 自动生成，请勿手动编辑此区块。 -->
 
-## **最近 7 天预约开始收藏集（截至北京时间 2026/12/01）**
+## **最近 7 天预约开始收藏集（截至北京时间 2026/12/03）**
+
+### **2026/12/03**
+
+<table>
+<thead><tr><th align="center" width="300">封面图</th><th align="left">描述</th><th align="left">时间</th><th align="left">统计</th></tr></thead>
+<tbody>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/bef3a372f4dff856b1d9b82ce3bc02379ca1082e.jpg" alt="白色相簿2" width="300"></td><td align="left">ID: 115379<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115379">白色相簿2</a><br>单抽价格：9.9 元<br>售卖状态：预约中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/03 18:00<br>开售：2026/12/04 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：16<br>预约：2,051<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/afc3b21bb514bc28b180919bd66fefffc11672ea.png" alt="小花仙花境回廊系列系列" width="300"></td><td align="left">ID: 115351<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115351">小花仙花境回廊系列系列</a><br>单抽价格：9.9 元<br>售卖状态：预约中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/03 17:00<br>开售：2026/12/04 17:00<br>结束：2027/12/04 17:00</td><td align="left">卡池：1<br>卡牌：19<br>预约：318<br>已售：0</td></tr>
+</tbody>
+</table>
+
+### **2026/12/02**
+
+<table>
+<thead><tr><th align="center" width="300">封面图</th><th align="left">描述</th><th align="left">时间</th><th align="left">统计</th></tr></thead>
+<tbody>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/c21634a36b7b057f31b0591b4c3b432c9c8b0b61.jpg" alt="小只芋集" width="300"></td><td align="left">ID: 115390<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115390">小只芋集</a><br>单抽价格：9.9 元<br>售卖状态：新奖励<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/02 19:00<br>开售：2026/12/03 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：8<br>预约：490<br>已售：0</td></tr>
+</tbody>
+</table>
 
 ### **2026/12/01**
 
@@ -133,31 +152,12 @@ uv run scripts/update_collection_index.py --offline
 </tbody>
 </table>
 
-### **2026/11/26**
-
-<table>
-<thead><tr><th align="center" width="300">封面图</th><th align="left">描述</th><th align="left">时间</th><th align="left">统计</th></tr></thead>
-<tbody>
-<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/4eb9e192a142b6afcd3bcd2138114ff88c1cf8b0.jpg" alt="怪想和你聊天" width="300"></td><td align="left">ID: 115276<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115276">怪想和你聊天</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/11/26 18:00<br>开售：2026/11/27 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：8<br>预约：242<br>已售：0</td></tr>
-<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/043d87135e77fa08f42dfcc9ea989eac2aca37c2.png" alt="月光童话物语" width="300"></td><td align="left">ID: 115235<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115235">月光童话物语</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/11/26 12:00<br>开售：2026/11/27 12:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：17<br>预约：353<br>已售：0</td></tr>
-</tbody>
-</table>
-
-### **2026/11/25**
-
-<table>
-<thead><tr><th align="center" width="300">封面图</th><th align="left">描述</th><th align="left">时间</th><th align="left">统计</th></tr></thead>
-<tbody>
-<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/1a9d106d0fb1c33f559b55bc7cbdac95ded39c83.png" alt="蜘蛛侠崭新之日收藏集" width="300"></td><td align="left">ID: 115314<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115314">蜘蛛侠崭新之日收藏集</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/11/25 18:00<br>开售：2026/11/26 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：8<br>预约：493<br>已售：0</td></tr>
-</tbody>
-</table>
-
 ---
 
 ## **全部收藏集索引**
 
 <details>
-<summary>展开全部 1840 个收藏集封面</summary>
+<summary>展开全部 1842 个收藏集封面</summary>
 
 <table>
 <thead><tr><th align="center" width="300">封面图</th><th align="left">描述</th><th align="left">时间</th><th align="left">统计</th></tr></thead>
@@ -187,7 +187,7 @@ uv run scripts/update_collection_index.py --offline
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/3acef3ab00b26efcc21152888075c6d570353b85.jpg" alt="永生动画收藏集-气壮山河" width="300"></td><td align="left">ID: 129<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=129">永生动画收藏集-气壮山河</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：羁绊之礼</td><td align="left">预约：2023/07/06 17:00<br>开售：2023/07/08 10:00<br>结束：永久</td><td align="left">卡池：2<br>卡牌：22<br>预约：1,405<br>已售：18,351</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/0bb2bf833ab9291447ad4af4bcd71a9790c256f3.png" alt="暹罗厘普收藏集" width="300"></td><td align="left">ID: 130<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=130">暹罗厘普收藏集</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：羁绊之礼</td><td align="left">预约：2023/07/11 12:00<br>开售：2023/07/12 12:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：8<br>预约：3,162<br>已售：129,231</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/4c6611559dd86cd06a942d5528daf7dafa02492e.jpg" alt="圣斗士星矢" width="300"></td><td align="left">ID: 131<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=131">圣斗士星矢</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：羁绊之礼</td><td align="left">预约：2023/07/13 14:00<br>开售：2023/07/14 14:00<br>结束：2024/02/04 15:00</td><td align="left">卡池：1<br>卡牌：29<br>预约：2,402<br>已售：21,997</td></tr>
-<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/9222cf0ee217425f71fbf8e22496ce934e4f9aee.jpg" alt="小只芋收藏集" width="300"></td><td align="left">ID: 132<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=132">小只芋收藏集</a><br>单抽价格：9.9 元<br>售卖状态：仅剩1天<br>奖励类型：羁绊之礼</td><td align="left">预约：2023/07/13 19:00<br>开售：2023/07/14 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：20<br>预约：2,138<br>已售：30,807</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/9222cf0ee217425f71fbf8e22496ce934e4f9aee.jpg" alt="小只芋收藏集" width="300"></td><td align="left">ID: 132<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=132">小只芋收藏集</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：羁绊之礼</td><td align="left">预约：2023/07/13 19:00<br>开售：2023/07/14 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：20<br>预约：2,138<br>已售：30,807</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/e3fd5083ca0aa53b52bb01626a9885f7b75923e8.png" alt="BML十周年收藏集" width="300"></td><td align="left">ID: 133<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=133">BML十周年收藏集</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：羁绊之礼</td><td align="left">预约：2023/07/13 17:00<br>开售：2023/07/14 12:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：8<br>预约：3,221<br>已售：52,299</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/01f766e6b801211bb2603a6608e36e9a92c0914c.jpg" alt="紗耶sayako收藏集" width="300"></td><td align="left">ID: 134<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=134">紗耶sayako收藏集</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：羁绊之礼</td><td align="left">预约：2023/07/14 18:00<br>开售：2023/07/16 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：14<br>预约：2,338<br>已售：41,535</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/b91ebe2718dbf3b354b1b529288ae92c74a743a7.jpg" alt="普通小狗-千禧回忆" width="300"></td><td align="left">ID: 136<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=136">普通小狗-千禧回忆</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：羁绊之礼</td><td align="left">预约：2023/07/17 14:00<br>开售：2023/07/18 14:00<br>结束：永久</td><td align="left">卡池：6<br>卡牌：116<br>预约：3,785<br>已售：293,434</td></tr>
@@ -1502,7 +1502,7 @@ uv run scripts/update_collection_index.py --offline
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/5cc62bd924790b78a591b504644aac3cf00ab989.jpg" alt="伊藤らぼ艺术集" width="300"></td><td align="left">ID: 110506<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=110506">伊藤らぼ艺术集</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2025/11/21 18:00<br>开售：2025/11/22 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：17<br>预约：812<br>已售：20,372</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/d892eff2a9ffdd89537352a0174c3d79e9db9cf3.jpg" alt="わか" width="300"></td><td align="left">ID: 110507<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=110507">わか</a><br>单抽价格：9.9 元<br>售卖状态：限时卡池<br>奖励类型：任务奖励</td><td align="left">预约：2025/11/16 18:00<br>开售：2025/11/17 18:00<br>结束：2027/09/01 00:00</td><td align="left">卡池：1<br>卡牌：8<br>预约：865<br>已售：3,589</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/02005abefef3edfd385e1f01986e1f9a3ccaac4f.png" alt="萌芽熊" width="300"></td><td align="left">ID: 110509<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=110509">萌芽熊</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2025/11/20 12:00<br>开售：2025/11/21 12:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：8<br>预约：224<br>已售：482</td></tr>
-<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/35cc950e1c1f1ad6e3a9242f63d36a41213b3784.png" alt="梨安不迷路·梨频失控" width="300"></td><td align="left">ID: 110524<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=110524">梨安不迷路·梨频失控</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2025/11/16 19:00<br>开售：2025/11/17 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：8<br>预约：903<br>已售：20,633</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/35cc950e1c1f1ad6e3a9242f63d36a41213b3784.png" alt="梨安不迷路·梨频失控" width="300"></td><td align="left">ID: 110524<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=110524">梨安不迷路·梨频失控</a><br>单抽价格：9.9 元<br>售卖状态：新奖励<br>奖励类型：任务奖励</td><td align="left">预约：2025/11/16 19:00<br>开售：2025/11/17 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：8<br>预约：903<br>已售：20,633</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/12ae553c1dc2a6b68cbfba5730cc3622d18d1136.png" alt="BanG Dream!Roselia" width="300"></td><td align="left">ID: 110542<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=110542">BanG Dream!Roselia</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2025/11/20 12:00<br>开售：2025/11/22 12:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：20<br>预约：21,094<br>已售：319,322</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/007e41ae95730a0648f59753d30e56530592f7d8.png" alt="假面骑士空我收藏集" width="300"></td><td align="left">ID: 110551<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=110551">假面骑士空我收藏集</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2025/11/21 17:00<br>开售：2025/11/22 17:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：9<br>预约：673<br>已售：19,308</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/8708905dea2323b05fd2ffb775f50508261c07c1.jpg" alt="库宝official" width="300"></td><td align="left">ID: 110554<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=110554">库宝official</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2025/11/19 19:00<br>开售：2025/11/20 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：13<br>预约：817<br>已售：8,529</td></tr>
@@ -2000,8 +2000,10 @@ uv run scripts/update_collection_index.py --offline
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/8d9a41f7a939aeb3ccc2b77a9bcccba86c2d21ed.png" alt="泽音Melody" width="300"></td><td align="left">ID: 115283<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115283">泽音Melody</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/11/20 19:00<br>开售：2026/11/21 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：9<br>预约：1,746<br>已售：0</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/4548c7e706a2d8652e3abbd3695fc777b9b3465c.jpg" alt="新纯chun" width="300"></td><td align="left">ID: 115301<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115301">新纯chun</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/11/24 19:00<br>开售：2026/11/25 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：21<br>预约：242<br>已售：0</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/1a9d106d0fb1c33f559b55bc7cbdac95ded39c83.png" alt="蜘蛛侠崭新之日收藏集" width="300"></td><td align="left">ID: 115314<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115314">蜘蛛侠崭新之日收藏集</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/11/25 18:00<br>开售：2026/11/26 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：8<br>预约：493<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/afc3b21bb514bc28b180919bd66fefffc11672ea.png" alt="小花仙花境回廊系列系列" width="300"></td><td align="left">ID: 115351<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115351">小花仙花境回廊系列系列</a><br>单抽价格：9.9 元<br>售卖状态：预约中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/03 17:00<br>开售：2026/12/04 17:00<br>结束：2027/12/04 17:00</td><td align="left">卡池：1<br>卡牌：19<br>预约：318<br>已售：0</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/df34f38b49f24eeee1dd6d5ac581237ce5e48d5d.jpg" alt="时箱" width="300"></td><td align="left">ID: 115363<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115363">时箱</a><br>单抽价格：9.9 元<br>售卖状态：新奖励<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/01 19:00<br>开售：2026/12/02 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：10<br>预约：622<br>已售：1,713</td></tr>
-<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/c21634a36b7b057f31b0591b4c3b432c9c8b0b61.jpg" alt="小只芋集" width="300"></td><td align="left">ID: 115390<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115390">小只芋集</a><br>单抽价格：9.9 元<br>售卖状态：预约中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/02 19:00<br>开售：2026/12/03 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：8<br>预约：490<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/bef3a372f4dff856b1d9b82ce3bc02379ca1082e.jpg" alt="白色相簿2" width="300"></td><td align="left">ID: 115379<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115379">白色相簿2</a><br>单抽价格：9.9 元<br>售卖状态：预约中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/03 18:00<br>开售：2026/12/04 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：16<br>预约：2,051<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/c21634a36b7b057f31b0591b4c3b432c9c8b0b61.jpg" alt="小只芋集" width="300"></td><td align="left">ID: 115390<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115390">小只芋集</a><br>单抽价格：9.9 元<br>售卖状态：新奖励<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/02 19:00<br>开售：2026/12/03 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：8<br>预约：490<br>已售：0</td></tr>
 </tbody>
 </table>
 
