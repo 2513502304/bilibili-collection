@@ -104,7 +104,7 @@ uv run scripts/update_collection_index.py --offline
 <!-- BILIBILI_COLLECTION_INDEX_START -->
 <!-- 下面内容由 scripts/update_collection_index.py 自动生成，请勿手动编辑此区块。 -->
 
-## **最近 7 天预约开始收藏集（截至北京时间 2026/12/12）**
+## **最近 7 天预约开始收藏集（截至北京时间 2026/12/13）**
 
 ### **2026/12/11**
 
@@ -120,8 +120,8 @@ uv run scripts/update_collection_index.py --offline
 <table>
 <thead><tr><th align="center" width="300">封面图</th><th align="left">描述</th><th align="left">时间</th><th align="left">统计</th></tr></thead>
 <tbody>
-<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/415396189956b9a96fc95c750dc4f5adb8739abe.png" alt="《凡人》动画·凡尘问道" width="300"></td><td align="left">ID: 115534<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115534">《凡人》动画·凡尘问道</a><br>单抽价格：9.9 元<br>售卖状态：新奖励<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/10 18:00<br>开售：2026/12/11 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：11<br>预约：1,776<br>已售：0</td></tr>
-<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/6ef518cd143df7142e38b765f75e0908a89dba0e.jpg" alt="多特蒙德-横耀三十年" width="300"></td><td align="left">ID: 115525<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115525">多特蒙德-横耀三十年</a><br>单抽价格：9.9 元<br>售卖状态：新奖励<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/10 19:00<br>开售：2026/12/11 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：28<br>预约：737<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/415396189956b9a96fc95c750dc4f5adb8739abe.png" alt="《凡人》动画·凡尘问道" width="300"></td><td align="left">ID: 115534<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115534">《凡人》动画·凡尘问道</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/10 18:00<br>开售：2026/12/11 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：11<br>预约：1,776<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/6ef518cd143df7142e38b765f75e0908a89dba0e.jpg" alt="多特蒙德-横耀三十年" width="300"></td><td align="left">ID: 115525<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115525">多特蒙德-横耀三十年</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/10 19:00<br>开售：2026/12/11 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：28<br>预约：737<br>已售：0</td></tr>
 </tbody>
 </table>
 
@@ -145,22 +145,12 @@ uv run scripts/update_collection_index.py --offline
 </tbody>
 </table>
 
-### **2026/12/06**
-
-<table>
-<thead><tr><th align="center" width="300">封面图</th><th align="left">描述</th><th align="left">时间</th><th align="left">统计</th></tr></thead>
-<tbody>
-<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/37c935be721904659b94f0f600db48c4be328e3d.png" alt="薄荷Miint" width="300"></td><td align="left">ID: 115434<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115434">薄荷Miint</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/06 19:00<br>开售：2026/12/07 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：9<br>预约：443<br>已售：0</td></tr>
-<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/5098c2738e0ec65a1fa05b5d0ca1daf307348f87.jpg" alt="小芙ProMax·芙里狐途" width="300"></td><td align="left">ID: 115398<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115398">小芙ProMax·芙里狐途</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/06 20:00<br>开售：2026/12/07 20:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：8<br>预约：427<br>已售：0</td></tr>
-</tbody>
-</table>
-
 ---
 
 ## **全部收藏集索引**
 
 <details>
-<summary>展开全部 1852 个收藏集封面</summary>
+<summary>展开全部 1853 个收藏集封面</summary>
 
 <table>
 <thead><tr><th align="center" width="300">封面图</th><th align="left">描述</th><th align="left">时间</th><th align="left">统计</th></tr></thead>
@@ -1955,7 +1945,7 @@ uv run scripts/update_collection_index.py --offline
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/deae7ea0e5e70d841f2bd4115945b14135a2b94f.png" alt="我好喜欢吃米线啊" width="300"></td><td align="left">ID: 114938<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=114938">我好喜欢吃米线啊</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/11/03 20:00<br>开售：2026/11/04 20:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：17<br>预约：281<br>已售：0</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/41581ef846bcd84c9719950073bcf2e9b0bebcc9.jpg" alt="AG.AL王者荣耀战队收藏集" width="300"></td><td align="left">ID: 114940<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=114940">AG.AL王者荣耀战队收藏集</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/11/02 12:00<br>开售：2026/11/03 12:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：12<br>预约：957<br>已售：4,864</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/094efc00d35531d921e251e3c5338a425f6ce471.png" alt="奇愿魔女酱" width="300"></td><td align="left">ID: 114949<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=114949">奇愿魔女酱</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/11/09 12:00<br>开售：2026/11/10 12:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：16<br>预约：87<br>已售：0</td></tr>
-<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/f8230ae9dcf6ae59d9bdfbe75464810343d69ecb.png" alt="阿萨Aza" width="300"></td><td align="left">ID: 114957<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=114957">阿萨Aza</a><br>单抽价格：9.9 元<br>售卖状态：新奖励<br>奖励类型：任务奖励</td><td align="left">预约：2026/10/31 20:00<br>开售：2026/11/01 20:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：17<br>预约：6,318<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/f8230ae9dcf6ae59d9bdfbe75464810343d69ecb.png" alt="阿萨Aza" width="300"></td><td align="left">ID: 114957<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=114957">阿萨Aza</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/10/31 20:00<br>开售：2026/11/01 20:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：17<br>预约：6,318<br>已售：0</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/db8abeae9e8d785d8ccd1a22100d8fab08c5753d.png" alt="VITALITYCS 2026蜂群集结" width="300"></td><td align="left">ID: 114970<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=114970">VITALITYCS 2026蜂群集结</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/11/04 12:00<br>开售：2026/11/05 12:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：12<br>预约：1,495<br>已售：50</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/8c17799cb7c67ae480b95ab13f1234959e401763.png" alt="此局归于她手·折原露露" width="300"></td><td align="left">ID: 114972<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=114972">此局归于她手·折原露露</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/11/03 19:00<br>开售：2026/11/04 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：8<br>预约：1,479<br>已售：0</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/092dffb55a2e06d7474039c2840065573d32be40.jpg" alt="朝比奈_Hina" width="300"></td><td align="left">ID: 114976<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=114976">朝比奈_Hina</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/11/14 19:00<br>开售：2026/11/15 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：8<br>预约：334<br>已售：0</td></tr>
@@ -2014,9 +2004,10 @@ uv run scripts/update_collection_index.py --offline
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/37c935be721904659b94f0f600db48c4be328e3d.png" alt="薄荷Miint" width="300"></td><td align="left">ID: 115434<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115434">薄荷Miint</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/06 19:00<br>开售：2026/12/07 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：9<br>预约：443<br>已售：0</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/4f9d3a6d4fa04747f2e6ac81363f5e573ab466c2.jpg" alt="多娜多娜" width="300"></td><td align="left">ID: 115462<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115462">多娜多娜</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/07 18:00<br>开售：2026/12/08 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：46<br>预约：5,615<br>已售：35,417</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/96e5d96fde25de4c10ff646950b9e0b0667512d7.jpg" alt="我的青春恋爱物语果然有问题。完" width="300"></td><td align="left">ID: 115476<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115476">我的青春恋爱物语果然有问题。完</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/08 12:00<br>开售：2026/12/09 12:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：12<br>预约：1,270<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/5e829a92656d4dbd6bbddf737f1e12592fa43c81.png" alt="《公主连结Re:Dive》童话物语" width="300"></td><td align="left">ID: 115492<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115492">《公主连结Re:Dive》童话物语</a><br>单抽价格：9.9 元<br>售卖状态：预约中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/14 12:00<br>开售：2026/12/15 12:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：26<br>预约：408<br>已售：0</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/80a05c75ce422527100d8ba781fe8219e8439d5b.png" alt="森乐园Ⅱ" width="300"></td><td align="left">ID: 115506<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115506">森乐园Ⅱ</a><br>单抽价格：9.9 元<br>售卖状态：新奖励<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/11 18:00<br>开售：2026/12/12 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：18<br>预约：705<br>已售：0</td></tr>
-<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/6ef518cd143df7142e38b765f75e0908a89dba0e.jpg" alt="多特蒙德-横耀三十年" width="300"></td><td align="left">ID: 115525<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115525">多特蒙德-横耀三十年</a><br>单抽价格：9.9 元<br>售卖状态：新奖励<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/10 19:00<br>开售：2026/12/11 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：28<br>预约：737<br>已售：0</td></tr>
-<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/415396189956b9a96fc95c750dc4f5adb8739abe.png" alt="《凡人》动画·凡尘问道" width="300"></td><td align="left">ID: 115534<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115534">《凡人》动画·凡尘问道</a><br>单抽价格：9.9 元<br>售卖状态：新奖励<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/10 18:00<br>开售：2026/12/11 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：11<br>预约：1,776<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/6ef518cd143df7142e38b765f75e0908a89dba0e.jpg" alt="多特蒙德-横耀三十年" width="300"></td><td align="left">ID: 115525<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115525">多特蒙德-横耀三十年</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/10 19:00<br>开售：2026/12/11 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：28<br>预约：737<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/415396189956b9a96fc95c750dc4f5adb8739abe.png" alt="《凡人》动画·凡尘问道" width="300"></td><td align="left">ID: 115534<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115534">《凡人》动画·凡尘问道</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/10 18:00<br>开售：2026/12/11 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：11<br>预约：1,776<br>已售：0</td></tr>
 </tbody>
 </table>
 
