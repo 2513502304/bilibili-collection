@@ -104,7 +104,7 @@ uv run scripts/update_collection_index.py --offline
 <!-- BILIBILI_COLLECTION_INDEX_START -->
 <!-- 下面内容由 scripts/update_collection_index.py 自动生成，请勿手动编辑此区块。 -->
 
-## **最近 7 天预约开始收藏集（截至北京时间 2026/12/15）**
+## **最近 7 天预约开始收藏集（截至北京时间 2026/12/16）**
 
 ### **2026/12/15**
 
