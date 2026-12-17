@@ -104,7 +104,19 @@ uv run scripts/update_collection_index.py --offline
 <!-- BILIBILI_COLLECTION_INDEX_START -->
 <!-- 下面内容由 scripts/update_collection_index.py 自动生成，请勿手动编辑此区块。 -->
 
-## **最近 7 天预约开始收藏集（截至北京时间 2026/12/16）**
+## **最近 7 天预约开始收藏集（截至北京时间 2026/12/17）**
+
+### **2026/12/17**
+
+<table>
+<thead><tr><th align="center" width="300">封面图</th><th align="left">描述</th><th align="left">时间</th><th align="left">统计</th></tr></thead>
+<tbody>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/19b4264649b8243294acbe1070902bbec0c46acb.png" alt="西园寺收藏集" width="300"></td><td align="left">ID: 115595<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115595">西园寺收藏集</a><br>单抽价格：9.9 元<br>售卖状态：预约中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/17 19:00<br>开售：2026/12/18 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：25<br>预约：217<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/487470488f0a95b7f300da02f262f985df050b6d.png" alt="魔法航线" width="300"></td><td align="left">ID: 115567<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115567">魔法航线</a><br>单抽价格：9.9 元<br>售卖状态：预约中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/17 21:00<br>开售：2026/12/18 21:00<br>结束：2027/12/17 21:00</td><td align="left">卡池：1<br>卡牌：12<br>预约：248<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/7bb345049705acbed0622f3abf99e3b3ccdd0dcf.png" alt="战双帕弥什·周年放映" width="300"></td><td align="left">ID: 115563<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115563">战双帕弥什·周年放映</a><br>单抽价格：9.9 元<br>售卖状态：预约中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/17 19:00<br>开售：2026/12/18 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：46<br>预约：3,039<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/826b8c74711564c1c0169db9f89a11aa1cd2ff45.png" alt="棕色尘埃2 3.5周年收藏集" width="300"></td><td align="left">ID: 115527<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115527">棕色尘埃2 3.5周年收藏集</a><br>单抽价格：9.9 元<br>售卖状态：预约中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/17 18:00<br>开售：2026/12/18 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：19<br>预约：2,120<br>已售：0</td></tr>
+</tbody>
+</table>
 
 ### **2026/12/15**
 
@@ -121,7 +133,7 @@ uv run scripts/update_collection_index.py --offline
 <table>
 <thead><tr><th align="center" width="300">封面图</th><th align="left">描述</th><th align="left">时间</th><th align="left">统计</th></tr></thead>
 <tbody>
-<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/5e829a92656d4dbd6bbddf737f1e12592fa43c81.png" alt="《公主连结Re:Dive》童话物语" width="300"></td><td align="left">ID: 115492<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115492">《公主连结Re:Dive》童话物语</a><br>单抽价格：9.9 元<br>售卖状态：新奖励<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/14 12:00<br>开售：2026/12/15 12:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：26<br>预约：408<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/5e829a92656d4dbd6bbddf737f1e12592fa43c81.png" alt="《公主连结Re:Dive》童话物语" width="300"></td><td align="left">ID: 115492<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115492">《公主连结Re:Dive》童话物语</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/14 12:00<br>开售：2026/12/15 12:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：26<br>预约：408<br>已售：0</td></tr>
 </tbody>
 </table>
 
@@ -134,22 +146,12 @@ uv run scripts/update_collection_index.py --offline
 </tbody>
 </table>
 
-### **2026/12/10**
-
-<table>
-<thead><tr><th align="center" width="300">封面图</th><th align="left">描述</th><th align="left">时间</th><th align="left">统计</th></tr></thead>
-<tbody>
-<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/415396189956b9a96fc95c750dc4f5adb8739abe.png" alt="《凡人》动画·凡尘问道" width="300"></td><td align="left">ID: 115534<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115534">《凡人》动画·凡尘问道</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/10 18:00<br>开售：2026/12/11 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：11<br>预约：1,776<br>已售：0</td></tr>
-<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/6ef518cd143df7142e38b765f75e0908a89dba0e.jpg" alt="多特蒙德-横耀三十年" width="300"></td><td align="left">ID: 115525<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115525">多特蒙德-横耀三十年</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/10 19:00<br>开售：2026/12/11 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：28<br>预约：737<br>已售：0</td></tr>
-</tbody>
-</table>
-
 ---
 
 ## **全部收藏集索引**
 
 <details>
-<summary>展开全部 1855 个收藏集封面</summary>
+<summary>展开全部 1859 个收藏集封面</summary>
 
 <table>
 <thead><tr><th align="center" width="300">封面图</th><th align="left">描述</th><th align="left">时间</th><th align="left">统计</th></tr></thead>
@@ -2004,11 +2006,15 @@ uv run scripts/update_collection_index.py --offline
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/37c935be721904659b94f0f600db48c4be328e3d.png" alt="薄荷Miint" width="300"></td><td align="left">ID: 115434<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115434">薄荷Miint</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/06 19:00<br>开售：2026/12/07 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：9<br>预约：443<br>已售：0</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/4f9d3a6d4fa04747f2e6ac81363f5e573ab466c2.jpg" alt="多娜多娜" width="300"></td><td align="left">ID: 115462<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115462">多娜多娜</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/07 18:00<br>开售：2026/12/08 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：46<br>预约：5,615<br>已售：35,417</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/96e5d96fde25de4c10ff646950b9e0b0667512d7.jpg" alt="我的青春恋爱物语果然有问题。完" width="300"></td><td align="left">ID: 115476<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115476">我的青春恋爱物语果然有问题。完</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/08 12:00<br>开售：2026/12/09 12:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：12<br>预约：1,270<br>已售：0</td></tr>
-<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/5e829a92656d4dbd6bbddf737f1e12592fa43c81.png" alt="《公主连结Re:Dive》童话物语" width="300"></td><td align="left">ID: 115492<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115492">《公主连结Re:Dive》童话物语</a><br>单抽价格：9.9 元<br>售卖状态：新奖励<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/14 12:00<br>开售：2026/12/15 12:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：26<br>预约：408<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/5e829a92656d4dbd6bbddf737f1e12592fa43c81.png" alt="《公主连结Re:Dive》童话物语" width="300"></td><td align="left">ID: 115492<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115492">《公主连结Re:Dive》童话物语</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/14 12:00<br>开售：2026/12/15 12:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：26<br>预约：408<br>已售：0</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/f9bd50d9675d85bc760f8dc55d2aa015776360f3.png" alt="轻音少女！！" width="300"></td><td align="left">ID: 115500<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115500">轻音少女！！</a><br>单抽价格：9.9 元<br>售卖状态：新奖励<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/15 12:00<br>开售：2026/12/16 12:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：21<br>预约：606<br>已售：0</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/80a05c75ce422527100d8ba781fe8219e8439d5b.png" alt="森乐园Ⅱ" width="300"></td><td align="left">ID: 115506<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115506">森乐园Ⅱ</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/11 18:00<br>开售：2026/12/12 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：18<br>预约：705<br>已售：0</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/6ef518cd143df7142e38b765f75e0908a89dba0e.jpg" alt="多特蒙德-横耀三十年" width="300"></td><td align="left">ID: 115525<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115525">多特蒙德-横耀三十年</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/10 19:00<br>开售：2026/12/11 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：28<br>预约：737<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/826b8c74711564c1c0169db9f89a11aa1cd2ff45.png" alt="棕色尘埃2 3.5周年收藏集" width="300"></td><td align="left">ID: 115527<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115527">棕色尘埃2 3.5周年收藏集</a><br>单抽价格：9.9 元<br>售卖状态：预约中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/17 18:00<br>开售：2026/12/18 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：19<br>预约：2,120<br>已售：0</td></tr>
 <tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/415396189956b9a96fc95c750dc4f5adb8739abe.png" alt="《凡人》动画·凡尘问道" width="300"></td><td align="left">ID: 115534<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115534">《凡人》动画·凡尘问道</a><br>单抽价格：9.9 元<br>售卖状态：在售中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/10 18:00<br>开售：2026/12/11 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：11<br>预约：1,776<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/7bb345049705acbed0622f3abf99e3b3ccdd0dcf.png" alt="战双帕弥什·周年放映" width="300"></td><td align="left">ID: 115563<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115563">战双帕弥什·周年放映</a><br>单抽价格：9.9 元<br>售卖状态：预约中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/17 19:00<br>开售：2026/12/18 18:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：46<br>预约：3,039<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/487470488f0a95b7f300da02f262f985df050b6d.png" alt="魔法航线" width="300"></td><td align="left">ID: 115567<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115567">魔法航线</a><br>单抽价格：9.9 元<br>售卖状态：预约中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/17 21:00<br>开售：2026/12/18 21:00<br>结束：2027/12/17 21:00</td><td align="left">卡池：1<br>卡牌：12<br>预约：248<br>已售：0</td></tr>
+<tr><td align="center" width="300"><img src="https://i0.hdslb.com/bfs/garb/19b4264649b8243294acbe1070902bbec0c46acb.png" alt="西园寺收藏集" width="300"></td><td align="left">ID: 115595<br>名称：<a href="https://www.bilibili.com/h5/mall/digital-card/home?from_id=&amp;act_id=115595">西园寺收藏集</a><br>单抽价格：9.9 元<br>售卖状态：预约中<br>奖励类型：任务奖励</td><td align="left">预约：2026/12/17 19:00<br>开售：2026/12/18 19:00<br>结束：永久</td><td align="left">卡池：1<br>卡牌：25<br>预约：217<br>已售：0</td></tr>
 </tbody>
 </table>
 
